@@ -13,7 +13,7 @@ Lo que escribes se queda en tu navegador.
 
 ## ¿Funciona?
 
-El 27 de diciembre de 2026 le pedimos la misma clínica a Gemini 3.8 Flash y atacamos las páginas en nuestro computador:
+El 27 de diciembre de 2026 le pedimos la misma clínica a Gemini Flash (seis páginas con cada pedido) y atacamos las páginas en nuestro computador:
 
 | Error | Pedido corto | Con el armador |
 |---|---|---|
@@ -28,7 +28,7 @@ El 27 de diciembre de 2026 le pedimos la misma clínica a Gemini 3.8 Flash y ata
 
 \* La sexta se caía al entrar y no se pudo probar.
 
-**Baja el riesgo, no lo borra.** Fue un solo modelo, un solo tipo de página y seis intentos. En una ronda anterior, una de las seis dejaba saltarse el bloqueo de claves con una cabecera inventada: sumamos esa regla y repetimos la prueba. Solo atacamos la veterinaria; los otros ejemplos usan las mismas reglas, pero no los probamos.
+**Baja el riesgo, no lo borra.** Fue una sola familia de modelos, un solo tipo de página y seis intentos. Las páginas con el armador son de Gemini 3.8 Flash; de las otras no guardamos la versión exacta. En una ronda anterior, una de las seis dejaba saltarse el bloqueo de claves con una cabecera inventada: sumamos esa regla y repetimos la prueba. Solo atacamos la veterinaria; los otros ejemplos usan las mismas reglas, pero no los probamos.
 
 ## Para cambiar algo
 
