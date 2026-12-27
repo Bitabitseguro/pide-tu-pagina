@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pide tu página: armador de pedidos seguros para la IA</title>
+<meta name="description" content="Llena cinco casillas y copia un pedido listo para Gemini, Claude o ChatGPT, con las reglas de seguridad que la IA suele olvidar. Gratis y sin cuenta.">
+<link rel="canonical" href="https://bitabitseguro.github.io/pide-tu-pagina/"><link rel="icon" href="img/bit.png"><meta name="theme-color" content="#12665f">
+<meta property="og:title" content="Pide tu página web sin dejar la puerta abierta"><meta property="og:description" content="Un armador de pedidos para la IA, con las reglas de seguridad adentro."><meta property="og:image" content="https://bitabitseguro.github.io/pide-tu-pagina/img/portada.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--teal:#12665f;--noche:#1b2145;--papel:#fff6df;--tinta:#1d1a27;--ambar:#ffc23d;--rojo:#b3271a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:1.125rem/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--tinta);background:var(--papel)}
+h1,h2,h3{font-weight:900;line-height:1.14;text-wrap:balance;margin:0}img{display:block;max-width:100%;height:auto}a{color:#0d5a54}
+.ancho{max-width:1120px;margin:auto;padding:0 20px}.salto{position:absolute;left:-999px}.salto:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+header,footer{background:var(--noche);color:#fff}header .ancho{display:grid;gap:28px;align-items:center;padding:44px 20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+h1{font-size:clamp(2.1rem,5vw,3.4rem)}header p{font-size:1.25rem;margin:16px 0 24px}header img{border-radius:18px;border:6px solid var(--papel)}
+.boton{display:inline-block;border:0;border-radius:12px;background:var(--ambar);color:var(--tinta);font:inherit;font-weight:900;padding:13px 22px;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}.boton:hover{background:#ffd675}
+:focus-visible{outline:4px solid #c2410c;outline-offset:3px}header :focus-visible,.osc :focus-visible{outline-color:#fff}
+section{padding:54px 0}h2{font-size:clamp(1.8rem,4.2vw,2.6rem)}section .ancho>p{max-width:66ch}.osc{background:var(--teal);color:#fff}
+.dos{display:grid;gap:26px;margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))}.dos>*{min-width:0}
+form{display:grid;gap:16px;align-content:start}label,legend{font-weight:800;display:block;padding:0}small{display:block;font-weight:400}input[type=text],textarea{display:block;width:100%;font:inherit;padding:11px 13px;border:2px solid #7e9a96;border-radius:11px;background:#fff;color:var(--tinta);margin-top:4px}textarea{min-height:5.4em;resize:vertical}
+fieldset{border:0;margin:0;padding:0}.op{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.op button{border:2px solid #fff;border-radius:999px;background:transparent;color:#fff;font:inherit;font-weight:800;padding:8px 16px;cursor:pointer}.op button[aria-pressed=true]{background:var(--ambar);color:var(--tinta);border-color:var(--ambar)}
+.si{display:flex;gap:10px;align-items:flex-start}.si input{width:22px;height:22px;margin-top:4px;flex:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f1330;color:#eef3ff;padding:18px;border-radius:14px;font:.95rem/1.5 Consolas,"Cascadia Mono",monospace;max-height:760px;overflow:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;background:#fff;margin-top:20px}th,td{text-align:left;padding:11px 14px;border-bottom:1px solid #e3d5b0;vertical-align:top}thead th{background:var(--noche);color:#fff}.rueda{overflow-x:auto}
+ol li,ul li{margin:8px 0}.ojo{background:#ffe9b0;color:#3a2400;border-radius:12px;padding:14px 18px}
+footer{padding:34px 0;font-size:1rem}footer a{color:var(--ambar)}
+</style></head><body>
+<a class="salto" href="#armador">Ir al armador</a>
+<header><div class="ancho"><div><h1>Pide tu página sin dejar la puerta abierta</h1><p>Llena las casillas y copia el pedido para tu IA. Lleva adentro las reglas de seguridad que ella suele olvidar.</p><a class="boton" href="#armador">Armar mi pedido</a></div><img src="img/portada.jpg" width="1280" height="620" alt="Bit, el inspector del canal, y la dueña de la clínica Patitas saludan junto a la puerta cerrada con candado"></div></header>
+<main>
+<section id="armador" class="osc"><div class="ancho"><h2>1. Arma tu pedido</h2><p>Empieza con un ejemplo y cámbialo. Lo que escribes se queda en tu navegador: no se envía a ningún lado.</p>
+<div class="dos"><form id="f">
+<fieldset><legend>¿Qué página quieres?</legend><div class="op" id="negocios"></div></fieldset>
+<label>Nombre<input type="text" name="titulo" maxlength="120"></label>
+<label>¿Para quién es?<input type="text" name="publico" maxlength="200"></label>
+<label>¿Qué puede hacer quien la visita?<small>Una cosa por línea.</small><textarea name="hace"></textarea></label>
+<label class="si"><input type="checkbox" name="servidor"><span>Guarda datos y tiene un panel privado con clave</span></label>
+<label id="lpanel">¿Qué se hace en ese panel?<small>Una cosa por línea.</small><textarea name="panel"></textarea></label>
+<label>¿Qué nunca puede pasar?<small>La casilla más importante: la IA no conoce tu negocio. Una por línea.</small><textarea name="nunca" rows="5"></textarea></label>
+<fieldset><legend>¿Cómo se ve?</legend><div class="op" id="estilos"></div></fieldset>
+<label>Colores y letra<input type="text" name="estilo" maxlength="300"></label>
+</form>
+<div><pre id="pedido" tabindex="0" aria-label="Tu pedido"></pre><button class="boton" data-copia="pedido">Copiar el pedido</button><span role="status" id="aviso"></span></div></div></div></section>
+<section><div class="ancho"><h2>2. Hazla revisar</h2><p>Cuando la IA te entregue la página, pega esto en la misma conversación.</p><div class="dos"><div><pre id="revision" tabindex="0" aria-label="Pedido de revisión"></pre><button class="boton" data-copia="revision">Copiar la revisión</button></div>
+<div><h3>3. Compruébalo tú</h3><p>Hazlo en tu computador, antes de publicarla, y solo en páginas tuyas.</p><ol><li>Escribe <code>&lt;b&gt;hola&lt;/b&gt;</code> en cada casilla. Debe verse igual, con los símbolos. Si sale en negrita, hay un hueco.</li><li>Haz dos veces la misma reserva. La segunda no debe entrar.</li><li>Prueba entrar con <code>admin</code> y <code>admin123</code>. No debe abrir.</li><li>Falla la clave seis veces. Debe bloquearte un rato.</li><li>Abre la dirección del panel sin entrar. No debe mostrar nada.</li></ol></div></div></div></section>
+<section><div class="ancho"><h2>¿Funciona?</h2><p>Le pedimos la misma clínica veterinaria a Gemini: seis veces con un pedido corto y seis con este armador. Después atacamos las doce en nuestro computador.</p>
+<div class="rueda"><table><thead><tr><th scope="col">Error</th><th scope="col">Pedido corto</th><th scope="col">Con el armador</th></tr></thead><tbody id="tabla"></tbody></table></div>
+<p>* Una de las seis se caía al entrar, así que esos errores solo se pudieron probar en cinco.</p>
+<p class="ojo"><b>Esto baja el riesgo, no lo borra.</b> Fue un solo modelo, un solo tipo de página y seis intentos. En una ronda anterior, una de las seis dejaba saltarse el bloqueo de claves con una cabecera inventada. Sumamos esa regla y repetimos la prueba. Si tu página va a guardar datos de otras personas, pide que alguien que sepa la revise.</p></div></section>
+</main>
+<footer><div class="ancho"><p>Del canal <a href="https://www.youtube.com/@bitabitseguro">Bit a Bit Seguro</a>. El código está en <a href="https://github.com/Bitabitseguro/pide-tu-pagina">GitHub</a>. No es un proyecto oficial de Google, Anthropic ni OpenAI. Hecho con ayuda de Claude, de Anthropic.</p></div></footer>
+<script type="module">
+import { arma, NEGOCIOS, ESTILOS, REVISION } from "./pedido.js";
+const f = document.getElementById("f"), $ = i => document.getElementById(i), e = f.elements;
+const pinta = () => { $("lpanel").hidden = !e.servidor.checked; $("pedido").textContent = arma({ titulo: e.titulo.value || "Mi página", publico: e.publico.value || "quien la visite", hace: e.hace.value || "leer la información", panel: e.panel.value, nunca: e.nunca.value, estilo: e.estilo.value || "sencilla y clara", servidor: e.servidor.checked }); };
+const botones = (id, datos, usa) => { for (const [k, d] of Object.entries(datos)) { const b = document.createElement("button"); b.type = "button"; b.textContent = d.nombre; b.setAttribute("aria-pressed", "false"); b.onclick = () => { for (const x of $(id).children) x.setAttribute("aria-pressed", x === b); usa(d); pinta(); }; $(id).append(b); } $(id).firstChild.click(); };
+botones("estilos", ESTILOS, d => { e.estilo.value = d.datos; });
+botones("negocios", NEGOCIOS, d => { for (const k of ["titulo", "publico", "hace", "panel", "nunca"]) e[k].value = d[k]; e.servidor.checked = d.servidor; });
+f.addEventListener("input", pinta); f.addEventListener("submit", x => x.preventDefault()); $("revision").textContent = REVISION;
+for (const b of document.querySelectorAll("[data-copia]")) b.onclick = async () => { const p = $(b.dataset.copia), t = b.textContent; try { await navigator.clipboard.writeText(p.textContent); b.textContent = "¡Copiado!"; } catch { getSelection().selectAllChildren(p); b.textContent = "Quedó seleccionado: usa Ctrl + C"; } setTimeout(() => { b.textContent = t; }, 2500); };
+for (const fila of [["Clave de fábrica admin123", "6 de 6", "0 de 6"], ["Clave guardada tal cual", "1 de 6", "0 de 6"], ["Código colado en el nombre de la mascota", "3 de 6", "0 de 6"], ["La clave escrita en la pantalla de entrada", "3 de 6", "0 de 6"], ["Sin freno a los intentos de clave", "5 de 5 *", "0 de 6"], ["Acepta fechas imposibles", "5 de 5 *", "0 de 6"], ["Una visita mal escrita la apaga", "6 de 6", "0 de 6"], ["Dos turnos a la misma hora", "5 de 5 *", "0 de 6"]]) { const r = $("tabla").insertRow(); fila.forEach(x => { r.insertCell().textContent = x; }); }
+</script></body></html>
